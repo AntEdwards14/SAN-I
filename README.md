@@ -73,3 +73,11 @@ python mesh_plot.py "$DATA/test.npy"
 ```
 
 Generated tables go to `experiments/results/part1/`. The archived tables remain unchanged. The simulations concern linear response operators on reconstructed geometries. They establish no general training or runtime guarantee.
+
+## License and citation
+
+The original Python code, Lean proofs and accompanying software documentation are available under the [MIT License](LICENSE). You may use, modify and distribute them, including in commercial products. Include the copyright and permission notices in copies or substantial portions of the software.
+
+This license covers the software. It grants no additional rights to the paper, the numerical tables in `data/`, external datasets or third-party dependencies.
+
+If you use SAN-I in research, please cite the [software](CITATION.cff) and include the release tag or commit hash for reproducibility. Academic citation is appreciated and is voluntary under the MIT License.

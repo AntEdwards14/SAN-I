@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use SAN-I in your research, please cite this software and record the release or commit you used."
+type: software
+title: "SAN-I: Soft Assignment Networks — On the Computational Role Width of Operator Families"
+authors:
+  - given-names: Sink
+    family-names: Edwards
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0000-5463-770X"
+repository-code: "https://github.com/AntEdwards14/SAN-I"
+url: "https://github.com/AntEdwards14/SAN-I"
+license: MIT
+keywords:
+  - soft assignment
+  - operator approximation
+  - computational role width
+  - Lean 4
