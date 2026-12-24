@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.lake/
+experiments/results/
+experiments/data/
+figures/
+*.npy
+*.npz
+*.pdf
+*.tex
+*.zip
+.env

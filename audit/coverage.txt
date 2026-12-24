@@ -1,0 +1,64 @@
+SAN.Roles.positive_basis.{u_1} {N : Type u_1} [Fintype N] [Nonempty N] (U : Submodule ℝ (N → ℝ)) (h : 1 ∈ U) :
+  ∃ K x S, Fintype.card K = Module.finrank ℝ ↥U ∧ (∀ (i : N) (k : K), 0 < S.P i k) ∧ S.P.mulVecLin.range = U
+'SAN.Roles.positive_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.projected_iff.{u_1, u_2} {N : Type u_1} {M : Type u_2} [Fintype N] [Fintype M] {S : SAN.SoftAssignment N M}
+  {Q : Matrix N N ℝ} (h : SAN.Roles.RoleProjector S Q) (X : Matrix N N ℝ) :
+  (∃ C, SAN.Roles.effective S C = X) ↔ Q * X = X ∧ X * Q = X
+'SAN.Roles.projected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.group_geometry.{u_1, u_2} {N : Type u_1} {I : Type u_2} [Fintype N] [Nonempty N] (T : I → Matrix N N ℝ)
+  (m : ℕ) (ε : ℝ) :
+  SAN.Roles.GroupFits T m ε ↔
+    ∃ Q Y, SAN.Roles.Admissible Q m ∧ ∀ (i : I), Q * Y i = Y i ∧ Y i * Q = Y i ∧ SAN.Roles.Fits (T i) (Y i) ε
+'SAN.Roles.group_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.bestError_least.{u_1, u_2} {N : Type u_1} {I : Type u_2} [Fintype N] [Nonempty N] [Fintype I] [Nonempty I]
+  (T : I → Matrix N N ℝ) {m L : ℕ} (hm : 0 < m) (hl : 0 < L) :
+  IsLeast {ε | SAN.Roles.Feasible T m L ε} (SAN.Roles.bestError T m L)
+'SAN.Roles.bestError_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.ThreeTasks.proper_cost (s : Finset SAN.Roles.ThreeTasks.Node) (hs : s.Nonempty) (hne : s ≠ Finset.univ) :
+  SAN.Roles.ThreeTasks.cost s = 2
+'SAN.Roles.ThreeTasks.proper_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.ThreeTasks.triple_cost : SAN.Roles.ThreeTasks.cost Finset.univ = 3
+'SAN.Roles.ThreeTasks.triple_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.ThreeTasks.violation :
+  ∃ A B,
+    SAN.Roles.ThreeTasks.cost A + SAN.Roles.ThreeTasks.cost B <
+      SAN.Roles.ThreeTasks.cost (A ∩ B) + SAN.Roles.ThreeTasks.cost (A ∪ B)
+'SAN.Roles.ThreeTasks.violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.Cover.mass_iff.{u_1, u_2, u_3} {N : Type u_1} {J : Type u_2} {I : Type u_3} [Fintype N] [Fintype J]
+  {Z : Matrix N J ℝ} [DecidableEq J] [Nonempty N] [Nonempty I] (h : SAN.Roles.Cover.Modes Z) (s : I → Finset J) {ε : ℝ}
+  (he : 0 ≤ ε) :
+  SAN.Roles.Feasible (SAN.Roles.Cover.tasks Z s) (Fintype.card J) 1 ε ↔
+    ∃ p, (∀ (j : J), 0 ≤ p j) ∧ ∑ j, p j = 1 ∧ ∀ (i : I), ∑ j ∈ s i, p j ≤ ε ^ 2
+'SAN.Roles.Cover.mass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.Cover.threshold.{u_1, u_2, u_3} {N : Type u_1} {J : Type u_2} {I : Type u_3} [Fintype N] [Fintype J]
+  {Z : Matrix N J ℝ} [DecidableEq J] [Nonempty N] [Nonempty I] [Fintype I] (h : SAN.Roles.Cover.Modes Z)
+  {s : I → Finset J} {x : J → ℝ} {y : I → ℝ} {ρ : ℝ} (c : SAN.Roles.Cover.Certificate s x y ρ) {ε : ℝ} (he : 0 ≤ ε) :
+  SAN.Roles.Feasible (SAN.Roles.Cover.tasks Z s) (Fintype.card J) 1 ε ↔ 1 / ρ ≤ ε ^ 2
+'SAN.Roles.Cover.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.Cover.Graph.reversal.{u_3} {N : Type u_3} [Fintype N] [Nonempty N] {ε : ℝ}
+  {X : Matrix N SAN.Roles.Cover.Graph.V ℝ} (h : SAN.Roles.Cover.Modes X) (he : 0 ≤ ε) (low : 1 / 3 ≤ ε ^ 2)
+  (high : ε ^ 2 < 1 / 2) :
+  SAN.Roles.roleBudget (SAN.Roles.Cover.tasks X SAN.Roles.Cover.Graph.cycle) ⋯ he = 5 ∧
+    SAN.Roles.roleBudget (SAN.Roles.Cover.tasks X SAN.Roles.Cover.Graph.triangles) ⋯ he = 6 ∧
+      SAN.Roles.roleBudget (SAN.Roles.Cover.tasks X SAN.Roles.Cover.Graph.cycle) ⋯ he = 5 ∧
+        SAN.Roles.roleBudget (SAN.Roles.Cover.tasks X SAN.Roles.Cover.Graph.triangles) ⋯ he = 4
+'SAN.Roles.Cover.Graph.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.Cover.Graph.common_iff.{u_1} {p : ℕ} [NeZero p] {N : Type u_1} [Fintype N] [Nonempty N]
+  {Z : Matrix N (Fin p) ℝ} {ε : ℝ} (h : SAN.Roles.Cover.Modes Z) (hp : 3 ≤ p) (he : 0 ≤ ε) :
+  SAN.Roles.Feasible (SAN.Roles.Cover.tasks Z SAN.Roles.Cover.Graph.ringEdges) 3 1 ε ↔
+    SAN.Roles.Cover.Graph.Common (SAN.Roles.Cover.tasks Z SAN.Roles.Cover.Graph.ringEdges) ε
+'SAN.Roles.Cover.Graph.common_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.Cover.Graph.odd_cycle_error.{u_1} {p : ℕ} [NeZero p] {N : Type u_1} [Fintype N] [Nonempty N]
+  {Z : Matrix N (Fin p) ℝ} (h : SAN.Roles.Cover.Modes Z) (hp : 3 ≤ p) (odd : Odd p) :
+  SAN.Roles.bestError (SAN.Roles.Cover.tasks Z SAN.Roles.Cover.Graph.ringEdges) 3 1 ^ 2 =
+    1 - 2 / ↑p * (1 - Real.sin (Real.pi / (2 * ↑p)))
+'SAN.Roles.Cover.Graph.odd_cycle_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.Cover.increasing_gain :
+  have w := fun k => SAN.Roles.roleBudget (SAN.Roles.Cover.singles SAN.Roles.Cover.hadamardModes) ⋯ ⋯;
+  w 0 - w 1 < w 1 - w 2
+'SAN.Roles.Cover.increasing_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAN.Roles.Cover.storage_switch (n : ℕ) :
+  (8 * n + 6 * 4 ^ 2 < 6 * n + 6 * 6 ^ 2 ↔ n < 60) ∧
+    (8 * n + 6 * 4 ^ 2 = 6 * n + 6 * 6 ^ 2 ↔ n = 60) ∧ 2 * n * 4 + 4 ^ 2 < 2 * n * 6 + 6 ^ 2
+'SAN.Roles.Cover.storage_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'transfer_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

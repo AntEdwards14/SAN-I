@@ -1,0 +1,11 @@
+Balanced projectors for d=1..40, four directed graph checks and reversal breakpoints passed.
+Counter({'win': 95, 'tie': 43, 'loss': 42, 12: 11, 8: 6})
+n=192 K= 4
+[0.16341, 9e-05, 0.0954, 0.10319, 0.10975, 0.10319, 0.10319]
+n=192 K= 6
+[0.79849, 0.00108, 0.10077, 0.11062, 0.11333, 0.14094, 0.12619]
+n=192 K= 8
+[4.0049, 0.01222, 0.1047, 0.11738, 0.13043, 0.11738, 0.13043]
+n=192 K= 10
+[20.06063, 0.14286, 0.10451, 0.12894, 0.13249, 0.15315, 0.14033]
+All strict separation breakpoint counts verified against archived fixed passes.
