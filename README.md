@@ -4,6 +4,8 @@
 
 Sink Edwards · Independent Researcher · [ORCID](https://orcid.org/0009-0000-5463-770X)
 
+[Read the preprint on Zenodo](https://doi.org/10.5281/zenodo.25601370) · DOI `10.5281/zenodo.25601370`
+
 How many roles must a linear model activate when a family of operators can share a limited number of assignment templates? This repository contains the experiments and selected Lean 4 proofs for that question.
 
 A useful starting example compares a six-cycle with two disjoint triangles. At spectral tolerance 0.65, the cycle needs five roles with one template, while the triangles need six. With two templates the cycle needs five and the triangles need four. The ranking reverses even though the two families have the same aggregate operator.
@@ -80,4 +82,16 @@ The original Python code, Lean proofs and accompanying software documentation ar
 
 This license covers the software. It grants no additional rights to the paper, the numerical tables in `data/`, external datasets or third-party dependencies.
 
-If you use SAN-I in research, please cite the [software](CITATION.cff) and include the release tag or commit hash for reproducibility. Academic citation is appreciated and is voluntary under the MIT License.
+If you build on the results, please cite the [preprint](https://doi.org/10.5281/zenodo.25601370). If you use the software, please also record the release tag or commit hash. The paper references [commit `1d29652`](https://github.com/AntEdwards14/SAN-I/tree/1d29652989f01657ebbb2f0163a407a190430db0). Citation is voluntary under the MIT License.
+
+```bibtex
+@misc{edwards2026sani,
+  author    = {Edwards, Sink},
+  title     = {Soft Assignment Networks: On the Computational Role Width of Operator Families},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.25601370},
+  url       = {https://doi.org/10.5281/zenodo.25601370}
+}
+```

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use SAN-I in your research, please cite this software and record the release or commit you used."
+message: "Please cite the preprint below. For reproducibility, also record the software release or commit you used."
 type: software
 title: "SAN-I: Soft Assignment Networks — On the Computational Role Width of Operator Families"
 authors:
@@ -15,3 +15,16 @@ keywords:
   - operator approximation
   - computational role width
   - Lean 4
+preferred-citation:
+  type: generic
+  title: "Soft Assignment Networks: On the Computational Role Width of Operator Families"
+  authors:
+    - given-names: Sink
+      family-names: Edwards
+      orcid: "https://orcid.org/0009-0000-5463-770X"
+  year: 2026
+  publisher:
+    name: Zenodo
+  status: preprint
+  doi: "10.5281/zenodo.25601370"
+  url: "https://doi.org/10.5281/zenodo.25601370"
